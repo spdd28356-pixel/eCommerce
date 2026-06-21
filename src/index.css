@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+.categories-section {
+  border-bottom: 1px solid #E0E0E0;
+  margin-bottom: 40px;
+  padding-bottom: 40px;
+}
