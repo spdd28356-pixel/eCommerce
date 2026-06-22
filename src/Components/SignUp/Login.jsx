@@ -47,14 +47,14 @@ const Login = () => {
             min-height: 85vh; /* Gives room for header/footer */
             display: flex;
             padding-top:20px;
-            align-items: center;
+            align-items: center;\=
             margin-top: 60px;
             margin-bottom: 60px;
         }
 
         .content-left {
             width: 55%;
-            background-color: #CBE4E8; /* Soft background fill from Figma */
+            background-color: #CBE4E8; 
             display: flex;
             justify-content: flex-end;
             align-items: center;
@@ -75,7 +75,7 @@ const Login = () => {
             flex-direction: column;
             justify-content: center;
             align-items: flex-start;
-            padding-left: 10%; /* Creates the balanced whitespace */
+            padding-left: 10%; 
         }
 
         .formHeader h1 {
@@ -166,7 +166,7 @@ const Login = () => {
             font-size: 14px;
         }
 
-        /* Responsive Fix */
+        /* Responsive */
         @media (max-width: 992px) {
             .content-left { display: none; }
             .formArea { width: 100%; padding-left: 5%; padding-right: 5%; align-items: center; }
